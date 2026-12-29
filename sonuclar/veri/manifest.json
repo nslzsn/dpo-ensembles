@@ -1,0 +1,15 @@
+{
+ "veri_rev": "91c6572c454088bf71b679ad90aa8dffcd0d5868",
+ "seed": 42,
+ "talimat": "Answer with the correct option in the format \"X) option text\".",
+ "bolumler": {
+  "egitim": 2000,
+  "gelistirme": 1000,
+  "test": 1000
+ },
+ "havuz": {
+  "Anatomy": 8057,
+  "Pharmacology": 7755,
+  "Pathology": 8292
+ }
+}

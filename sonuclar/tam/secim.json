@@ -1,0 +1,10 @@
+{
+ "lr": 0.0001,
+ "beta": 0.1,
+ "dogruluk": 61.0,
+ "temel": 54.7,
+ "tum_veri_lr_adaylari": [
+  0.0001,
+  5e-05
+ ]
+}
